@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ausha/player",
+	"version": "1.2.11",
+	"title": "Ausha Player",
+	"category": "embed",
+	"icon": "microphone",
+	"description": "Embed the Ausha podcast player: latest episode, a specific episode, or the whole show as a playlist.",
+	"keywords": [ "podcast", "ausha", "audio", "player", "episode" ],
+	"textdomain": "ausha-podcast",
+	"attributes": {
+		"mode": {
+			"type": "string",
+			"default": "latest"
+		},
+		"showId": {
+			"type": "string",
+			"default": ""
+		},
+		"podcastId": {
+			"type": "string",
+			"default": ""
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"dark": {
+			"type": "boolean"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js"
+}

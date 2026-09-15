@@ -1,0 +1,24 @@
+<wpml-config>
+	<!-- translate="2": "display as translated" - episodes stay visible on every
+	     language of the site, in their original language, until translated. -->
+	<custom-types>
+		<custom-type translate="2">ausha_episode</custom-type>
+	</custom-types>
+	<taxonomies>
+		<taxonomy translate="0">ausha_show</taxonomy>
+	</taxonomies>
+	<custom-fields>
+		<!-- Copied so a translated episode keeps a working player and metadata. -->
+		<custom-field action="copy">_ausha_podcast_id</custom-field>
+		<custom-field action="copy">_ausha_show_id</custom-field>
+		<custom-field action="copy">_ausha_audio_url</custom-field>
+		<custom-field action="copy">_ausha_episode_link</custom-field>
+		<custom-field action="copy">_ausha_duration</custom-field>
+		<custom-field action="copy">_ausha_season</custom-field>
+		<custom-field action="copy">_ausha_episode_number</custom-field>
+		<custom-field action="copy">_ausha_transcript_url</custom-field>
+		<!-- Never copied: the GUID is the import de-duplication key. -->
+		<custom-field action="ignore">_ausha_guid</custom-field>
+		<custom-field action="ignore">_ausha_transcript_text</custom-field>
+	</custom-fields>
+</wpml-config>
