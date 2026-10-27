@@ -32,7 +32,7 @@ class Ausha_Player {
 
 		if ( $block_type && ! empty( $block_type->editor_script_handles ) ) {
 			foreach ( $block_type->editor_script_handles as $handle ) {
-				wp_set_script_translations( $handle, 'ausha-podcast' );
+				wp_set_script_translations( $handle, 'ausha-podcast', AUSHA_PODCAST_DIR . 'languages' );
 			}
 		}
 

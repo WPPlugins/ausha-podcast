@@ -1,0 +1,679 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ausha Podcast 1.2.14\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ausha-podcast\n"
+"POT-Creation-Date: 2026-10-27T15:39:46+00:00\n"
+"PO-Revision-Date: 2026-09-15 09:30+0000\n"
+"Last-Translator: Ausha <support@ausha.co>\n"
+"Language-Team: Ausha\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. Plugin Name of the plugin
+#: ausha-podcast.php includes/class-ausha-settings.php:49
+msgid "Ausha Podcast"
+msgstr "Ausha Podcast"
+
+#. Description of the plugin
+#: ausha-podcast.php
+msgid ""
+"The official Ausha plugin. Embed your podcast player and publish your "
+"episodes automatically — always in sync with your show."
+msgstr ""
+"L’extension officielle Ausha. Intégrez votre lecteur de podcast et publiez "
+"vos épisodes automatiquement — toujours synchronisés avec votre émission."
+
+#. Author of the plugin
+#: ausha-podcast.php includes/class-ausha-settings.php:50
+msgid "Ausha"
+msgstr "Ausha"
+
+#. Author URI of the plugin
+#: ausha-podcast.php
+msgid "https://www.ausha.co/"
+msgstr "https://www.ausha.co/"
+
+#: ausha-podcast.php:270 includes/class-ausha-cpt.php:30
+#: includes/class-ausha-settings.php:58 includes/class-ausha-settings.php:59
+#: includes/class-ausha-settings.php:429
+msgid "Shows"
+msgstr "Émissions"
+
+#: ausha-podcast.php:309 includes/class-ausha-settings.php:700
+msgid "Every 15 minutes"
+msgstr "Toutes les 15 minutes"
+
+#: includes/class-ausha-cpt.php:31 includes/class-ausha-shows-table.php:51
+#: blocks/player/index.js:140 blocks/player/index.js:309
+msgid "Show"
+msgstr "Émission"
+
+#: includes/class-ausha-cpt.php:47 includes/class-ausha-shows-table.php:53
+msgid "Episodes"
+msgstr "Épisodes"
+
+#: includes/class-ausha-cpt.php:48 blocks/player/index.js:165
+msgid "Episode"
+msgstr "Épisode"
+
+#: includes/class-ausha-cpt.php:49
+msgid "Add New Episode"
+msgstr "Ajouter un épisode"
+
+#: includes/class-ausha-cpt.php:50
+msgid "Edit Episode"
+msgstr "Modifier l’épisode"
+
+#: includes/class-ausha-cpt.php:51
+msgid "New Episode"
+msgstr "Nouvel épisode"
+
+#: includes/class-ausha-cpt.php:52
+msgid "View Episode"
+msgstr "Voir l’épisode"
+
+#: includes/class-ausha-cpt.php:53
+msgid "Search Episodes"
+msgstr "Rechercher des épisodes"
+
+#: includes/class-ausha-cpt.php:54
+msgid "No episodes found."
+msgstr "Aucun épisode trouvé."
+
+#: includes/class-ausha-cpt.php:55
+msgid "No episodes found in Trash."
+msgstr "Aucun épisode dans la corbeille."
+
+#: includes/class-ausha-cpt.php:56
+msgid "All Episodes"
+msgstr "Tous les épisodes"
+
+#: includes/class-ausha-cpt.php:58
+msgid "Podcast episodes imported from Ausha."
+msgstr "Épisodes de podcast importés depuis Ausha."
+
+#: includes/class-ausha-cpt.php:112 blocks/player/index.js:291
+msgid "All shows"
+msgstr "Toutes les émissions"
+
+#: includes/class-ausha-episodes.php:22 blocks/player/index.js:255
+msgid "Ausha Episodes List"
+msgstr "Liste d’épisodes Ausha"
+
+#: includes/class-ausha-episodes.php:23 blocks/player/index.js:256
+msgid "A list of your imported podcast episodes, with players."
+msgstr "La liste de vos épisodes de podcast importés, avec players."
+
+#: includes/class-ausha-episodes.php:41 blocks/player/index.js:345
+msgid "Ausha Shows List"
+msgstr "Liste des émissions Ausha"
+
+#: includes/class-ausha-episodes.php:42 blocks/player/index.js:346
+msgid "All your connected shows, with links to their episode pages."
+msgstr ""
+"Toutes vos émissions connectées, avec liens vers leurs pages d’épisodes."
+
+#: includes/class-ausha-episodes.php:63
+msgid "Show episodes archive (Ausha)"
+msgstr "Archive des épisodes d’une émission (Ausha)"
+
+#: includes/class-ausha-episodes.php:64
+msgid "The episodes of one show, provided by the Ausha Podcast plugin."
+msgstr "Les épisodes d’une émission, fournis par l’extension Ausha Podcast."
+
+#: includes/class-ausha-episodes.php:77
+msgid "Episodes archive (Ausha)"
+msgstr "Archive des épisodes (Ausha)"
+
+#: includes/class-ausha-episodes.php:78
+msgid "The episode list provided by the Ausha Podcast plugin."
+msgstr "La liste d’épisodes fournie par l’extension Ausha Podcast."
+
+#: includes/class-ausha-episodes.php:100 includes/class-ausha-importer.php:153
+#: includes/class-ausha-rest.php:43
+msgid ""
+"No Ausha feed configured. Please set your Ausha RSS feed URL in the plugin "
+"settings."
+msgstr ""
+"Aucun flux Ausha configuré. Veuillez renseigner l’URL de votre flux RSS "
+"Ausha dans les réglages de l’extension."
+
+#. translators: %d: number of episodes.
+#: includes/class-ausha-episodes.php:141
+#, php-format
+msgid "%d episode"
+msgid_plural "%d episodes"
+msgstr[0] "%d épisode"
+msgstr[1] "%d épisodes"
+
+#: includes/class-ausha-episodes.php:143
+#: includes/class-ausha-shows-table.php:115
+msgid "View episodes"
+msgstr "Voir les épisodes"
+
+#: includes/class-ausha-episodes.php:241
+msgid ""
+"No episodes found. Check the Ausha plugin settings and run a synchronization."
+msgstr ""
+"Aucun épisode trouvé. Vérifiez les réglages de l’extension Ausha et lancez "
+"une synchronisation."
+
+#: includes/class-ausha-feed.php:35
+msgid ""
+"This is not a valid Ausha feed URL. It must look like https://feed.ausha.co/"
+"xxxxxxx."
+msgstr ""
+"Ceci n’est pas une URL de flux Ausha valide. Elle doit ressembler à https://"
+"feed.ausha.co/xxxxxxx."
+
+#. translators: %d: HTTP status code.
+#: includes/class-ausha-feed.php:64
+#, php-format
+msgid ""
+"The Ausha feed could not be fetched (HTTP %d). Please check the feed URL."
+msgstr ""
+"Le flux Ausha n’a pas pu être récupéré (HTTP %d). Veuillez vérifier l’URL du "
+"flux."
+
+#: includes/class-ausha-feed.php:95
+msgid "The Ausha feed could not be parsed."
+msgstr "Le flux Ausha n’a pas pu être analysé."
+
+#: includes/class-ausha-importer.php:126
+msgid "Automatic import is disabled."
+msgstr "L’import automatique est désactivé."
+
+#: includes/class-ausha-importer.php:135
+msgid "An import is already running."
+msgstr "Un import est déjà en cours."
+
+#: includes/class-ausha-player.php:125
+msgid ""
+"Ausha Podcast: please set your Ausha RSS feed URL in the plugin settings."
+msgstr ""
+"Ausha Podcast : veuillez renseigner l’URL de votre flux RSS Ausha dans les "
+"réglages de l’extension."
+
+#: includes/class-ausha-player.php:194
+msgid "Ausha Podcast Player"
+msgstr "Player Podcast Ausha"
+
+#: includes/class-ausha-settings.php:39 includes/class-ausha-settings.php:66
+#: includes/class-ausha-settings.php:67 includes/class-ausha-settings.php:652
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-ausha-settings.php:185 includes/class-ausha-settings.php:386
+msgid ""
+"This is not a valid Ausha feed URL. It must look like https://feed.ausha.co/"
+"xxxxxxx. Only Ausha feeds are supported."
+msgstr ""
+"Ceci n’est pas une URL de flux Ausha valide. Elle doit ressembler à https://"
+"feed.ausha.co/xxxxxxx. Seuls les flux Ausha sont pris en charge."
+
+#: includes/class-ausha-settings.php:228 includes/class-ausha-settings.php:613
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas l’autorisation de faire cela."
+
+#: includes/class-ausha-settings.php:383
+msgid "Show added. Its episodes are being imported in the background."
+msgstr "Émission ajoutée. Ses épisodes sont en cours d’import en arrière-plan."
+
+#: includes/class-ausha-settings.php:384
+msgid "Show updated."
+msgstr "Émission mise à jour."
+
+#: includes/class-ausha-settings.php:385
+msgid "Show removed. Its already-imported episodes were kept."
+msgstr "Émission retirée. Ses épisodes déjà importés ont été conservés."
+
+#: includes/class-ausha-settings.php:393
+msgid ""
+"Not hosted on Ausha yet? Create your show or migrate it for free — Ausha "
+"imports your existing RSS feed automatically."
+msgstr ""
+"Pas encore hébergé chez Ausha ? Créez votre émission ou migrez-la "
+"gratuitement — Ausha importe automatiquement votre flux RSS existant."
+
+#: includes/class-ausha-settings.php:407
+msgid ""
+"Import started. It runs in the background, batch after batch — you can leave "
+"this page."
+msgstr ""
+"L’import a démarré. Il se poursuit en arrière-plan, lot après lot — vous "
+"pouvez quitter cette page."
+
+#. translators: 1: number of imported episodes, 2: number of episodes left to import.
+#: includes/class-ausha-settings.php:418
+#, php-format
+msgid ""
+"Import in progress: %1$d episodes imported, %2$d left. This page refreshes "
+"automatically."
+msgstr ""
+"Import en cours : %1$d épisodes importés, %2$d restants. Cette page "
+"s’actualise automatiquement."
+
+#: includes/class-ausha-settings.php:434 includes/class-ausha-settings.php:497
+msgid "Add a show"
+msgstr "Ajouter une émission"
+
+#: includes/class-ausha-settings.php:443
+msgid "Welcome! Connect your first show"
+msgstr "Bienvenue ! Connectez votre première émission"
+
+#: includes/class-ausha-settings.php:445
+msgid ""
+"Paste your Ausha RSS feed below: your episodes will be imported "
+"automatically, and the Ausha player will be available everywhere on your "
+"site."
+msgstr ""
+"Collez votre flux RSS Ausha ci-dessous : vos épisodes seront importés "
+"automatiquement, et le player Ausha sera disponible partout sur votre site."
+
+#: includes/class-ausha-settings.php:448
+msgid ""
+"Podcast hosted elsewhere, or no podcast yet? Ausha hosts and distributes "
+"your show everywhere, with powerful marketing tools — migrating is free and "
+"automatic from your existing RSS feed."
+msgstr ""
+"Podcast hébergé ailleurs, ou pas encore de podcast ? Ausha héberge et "
+"diffuse votre émission partout, avec des outils marketing puissants — la "
+"migration est gratuite et automatique depuis votre flux RSS existant."
+
+#: includes/class-ausha-settings.php:452
+msgid "Add my show"
+msgstr "Ajouter mon émission"
+
+#: includes/class-ausha-settings.php:455
+msgid "Try Ausha for free"
+msgstr "Essayer Ausha gratuitement"
+
+#: includes/class-ausha-settings.php:458
+msgid "No credit card needed"
+msgstr "Sans carte bancaire"
+
+#. translators: %s: human-readable time difference.
+#: includes/class-ausha-settings.php:468
+#, php-format
+msgid "Last synchronization: %s ago."
+msgstr "Dernière synchronisation : il y a %s."
+
+#: includes/class-ausha-settings.php:497
+msgid "Edit show"
+msgstr "Modifier l’émission"
+
+#: includes/class-ausha-settings.php:498
+msgid "Back to the shows list"
+msgstr "Retour à la liste des émissions"
+
+#: includes/class-ausha-settings.php:505
+msgid "Ausha RSS feed URL"
+msgstr "URL du flux RSS Ausha"
+
+#: includes/class-ausha-settings.php:512
+msgid ""
+"You can find each RSS feed URL in your Ausha dashboard, under Settings → "
+"Distribution. Only Ausha feeds (feed.ausha.co) are supported. Add several "
+"shows to import and display all of them on this site."
+msgstr ""
+"Vous trouverez chaque URL de flux RSS dans votre interface Ausha, rubrique "
+"Paramètres → Diffusion. Seuls les flux Ausha (feed.ausha.co) sont pris en "
+"charge. Ajoutez plusieurs émissions pour toutes les importer et les afficher "
+"sur ce site."
+
+#: includes/class-ausha-settings.php:518
+#: includes/class-ausha-shows-table.php:56
+msgid "Language"
+msgstr "Langue"
+
+#: includes/class-ausha-settings.php:521
+msgid "— Default —"
+msgstr "— Par défaut —"
+
+#: includes/class-ausha-settings.php:526
+msgid "Imported episodes get this language."
+msgstr "Les épisodes importés recevront cette langue."
+
+#: includes/class-ausha-settings.php:531
+#: includes/class-ausha-shows-table.php:58
+msgid "Blog post category"
+msgstr "Catégorie des articles"
+
+#: includes/class-ausha-settings.php:539
+msgid "— No category —"
+msgstr "— Aucune catégorie —"
+
+#: includes/class-ausha-settings.php:545
+msgid "Only used when episodes are imported as blog posts."
+msgstr ""
+"Utilisé uniquement lorsque les épisodes sont importés en tant qu’articles de "
+"blog."
+
+#: includes/class-ausha-settings.php:549
+msgid "Episode import"
+msgstr "Import des épisodes"
+
+#: includes/class-ausha-settings.php:553
+msgid "Import the episodes of this show"
+msgstr "Importer les épisodes de cette émission"
+
+#: includes/class-ausha-settings.php:555
+msgid ""
+"Uncheck to use this show only in players and lists, without creating content."
+msgstr ""
+"Décochez pour utiliser cette émission uniquement dans les players et les "
+"listes, sans créer de contenu."
+
+#: includes/class-ausha-settings.php:559 includes/class-ausha-settings.php:670
+msgid "Import episodes as"
+msgstr "Importer les épisodes en tant que"
+
+#: includes/class-ausha-settings.php:562 includes/class-ausha-settings.php:572
+#: includes/class-ausha-settings.php:592
+msgid "— Default (global setting) —"
+msgstr "— Par défaut (réglage général) —"
+
+#: includes/class-ausha-settings.php:563 includes/class-ausha-settings.php:674
+msgid "Blog posts"
+msgstr "Articles de blog"
+
+#: includes/class-ausha-settings.php:564 includes/class-ausha-settings.php:678
+msgid "Episodes (dedicated content type, with its own /episodes/ archive page)"
+msgstr ""
+"Épisodes (type de contenu dédié, avec sa propre page d’archive /episodes/)"
+
+#: includes/class-ausha-settings.php:569 includes/class-ausha-settings.php:684
+msgid "Status of imported episodes"
+msgstr "Statut des épisodes importés"
+
+#: includes/class-ausha-settings.php:573 includes/class-ausha-settings.php:688
+msgid "Publish immediately"
+msgstr "Publier immédiatement"
+
+#: includes/class-ausha-settings.php:574 includes/class-ausha-settings.php:692
+msgid "Save as draft"
+msgstr "Enregistrer comme brouillon"
+
+#: includes/class-ausha-settings.php:579 includes/class-ausha-settings.php:759
+#: blocks/player/index.js:177
+msgid "Player color"
+msgstr "Couleur du player"
+
+#: includes/class-ausha-settings.php:583
+msgid "Use a specific color for this show"
+msgstr "Utiliser une couleur spécifique pour cette émission"
+
+#: includes/class-ausha-settings.php:589 includes/class-ausha-settings.php:763
+#: blocks/player/index.js:193
+msgid "Dark mode"
+msgstr "Mode sombre"
+
+#: includes/class-ausha-settings.php:593
+msgid "Light player"
+msgstr "Player clair"
+
+#: includes/class-ausha-settings.php:594
+msgid "Dark player"
+msgstr "Player sombre"
+
+#: includes/class-ausha-settings.php:600
+msgid "Save"
+msgstr "Enregistrer"
+
+#: includes/class-ausha-settings.php:600
+msgid "Add"
+msgstr "Ajouter"
+
+#: includes/class-ausha-settings.php:601
+msgid "Cancel"
+msgstr "Annuler"
+
+#: includes/class-ausha-settings.php:658
+msgid "Automatic episode import"
+msgstr "Import automatique des épisodes"
+
+#: includes/class-ausha-settings.php:661
+msgid "Automatic import"
+msgstr "Import automatique"
+
+#: includes/class-ausha-settings.php:665
+msgid "Automatically create content for existing episodes and each new episode"
+msgstr ""
+"Créer automatiquement un contenu pour les épisodes existants et pour chaque "
+"nouvel épisode"
+
+#: includes/class-ausha-settings.php:697
+msgid "Check for new episodes"
+msgstr "Vérifier les nouveaux épisodes"
+
+#: includes/class-ausha-settings.php:701
+msgid "Every hour"
+msgstr "Toutes les heures"
+
+#: includes/class-ausha-settings.php:702
+msgid "Twice a day"
+msgstr "Deux fois par jour"
+
+#: includes/class-ausha-settings.php:703
+msgid "Once a day"
+msgstr "Une fois par jour"
+
+#: includes/class-ausha-settings.php:708
+msgid "Featured images"
+msgstr "Images mises en avant"
+
+#: includes/class-ausha-settings.php:712
+msgid "Use the episode cover as featured image"
+msgstr "Utiliser la pochette de l’épisode comme image mise en avant"
+
+#: includes/class-ausha-settings.php:717
+msgid "Cover on the episode page"
+msgstr "Cover sur la page épisode"
+
+#: includes/class-ausha-settings.php:721
+msgid "Reduced and centered (recommended: the cover is square)"
+msgstr "Réduite et centrée (recommandé : la cover est carrée)"
+
+#: includes/class-ausha-settings.php:725
+msgid "Theme default (often full width)"
+msgstr "Taille du thème (souvent pleine largeur)"
+
+#: includes/class-ausha-settings.php:729
+msgid "Hidden (the player already shows the artwork)"
+msgstr "Masquée (le player affiche déjà la pochette)"
+
+#: includes/class-ausha-settings.php:731
+msgid ""
+"Only affects the single episode page. Episode lists keep their thumbnails."
+msgstr ""
+"N’affecte que la page de l’épisode. Les listes d’épisodes conservent leurs "
+"vignettes."
+
+#: includes/class-ausha-settings.php:735
+msgid "Excerpts"
+msgstr "Extraits"
+
+#: includes/class-ausha-settings.php:739
+msgid "Generate a clean excerpt for each episode (links removed)"
+msgstr "Générer un extrait propre pour chaque épisode (liens supprimés)"
+
+#: includes/class-ausha-settings.php:741
+msgid ""
+"Uncheck to display no excerpt at all for episodes, even if the theme usually "
+"shows one."
+msgstr ""
+"Décochez pour n’afficher aucun extrait pour les épisodes, même si le thème "
+"en affiche habituellement un."
+
+#: includes/class-ausha-settings.php:745
+msgid "Transcript"
+msgstr "Transcription"
+
+#: includes/class-ausha-settings.php:749
+msgid ""
+"Display the episode transcript on the page, when available in the RSS feed"
+msgstr ""
+"Afficher la transcription de l’épisode sur la page, lorsqu’elle est "
+"disponible dans le flux RSS"
+
+#: includes/class-ausha-settings.php:751
+msgid ""
+"Shown as a collapsible “Episode transcript” section below the episode notes. "
+"Turning this off hides all transcripts without editing the posts."
+msgstr ""
+"Affichée sous la forme d’une section repliable « Transcription de "
+"l’épisode » sous les notes de l’épisode. Désactiver cette option masque "
+"toutes les transcriptions sans modifier les contenus."
+
+#: includes/class-ausha-settings.php:756
+msgid "Player appearance"
+msgstr "Apparence du player"
+
+#: includes/class-ausha-settings.php:767
+msgid "Use the dark version of the player"
+msgstr "Utiliser la version sombre du player"
+
+#: includes/class-ausha-settings.php:778
+msgid "How to embed the player"
+msgstr "Comment intégrer le player"
+
+#: includes/class-ausha-settings.php:779
+msgid ""
+"In the block editor (Gutenberg), add the “Ausha Player” block: it can play "
+"your latest episode, a specific episode, or your whole show as a playlist."
+msgstr ""
+"Dans l’éditeur de blocs (Gutenberg), ajoutez le bloc « Player Ausha » : il "
+"peut lire votre dernier épisode, un épisode précis, ou toute votre émission "
+"sous forme de playlist."
+
+#: includes/class-ausha-settings.php:781
+msgid "You can also use the shortcode anywhere:"
+msgstr "Vous pouvez aussi utiliser le shortcode où vous voulez :"
+
+#: includes/class-ausha-shows-table.php:52
+msgid "Show ID"
+msgstr "ID de l’émission"
+
+#: includes/class-ausha-shows-table.php:98
+msgid "Edit"
+msgstr "Modifier"
+
+#: includes/class-ausha-shows-table.php:113
+msgid "Sync now"
+msgstr "Synchroniser maintenant"
+
+#: includes/class-ausha-shows-table.php:119
+msgid "Remove this show? Its already-imported episodes will be kept."
+msgstr "Retirer cette émission ? Ses épisodes déjà importés seront conservés."
+
+#: includes/class-ausha-shows-table.php:120
+msgid "Remove"
+msgstr "Retirer"
+
+#: includes/class-ausha-shows-table.php:167
+msgid "Import disabled (player only)"
+msgstr "Import désactivé (player uniquement)"
+
+#. translators: 1: imported episodes, 2: episodes in the feed.
+#: includes/class-ausha-shows-table.php:170
+#, php-format
+msgid "%1$d imported / %2$d in the feed"
+msgstr "%1$d importés / %2$d dans le flux"
+
+#: includes/class-ausha-transcript.php:31
+msgid "Ausha Transcript"
+msgstr "Transcription Ausha"
+
+#: includes/class-ausha-transcript.php:79
+msgid "Episode transcript"
+msgstr "Transcription de l’épisode"
+
+#: blocks/player/index.js:110
+msgid "Unable to load the episode list."
+msgstr "Impossible de charger la liste des épisodes."
+
+#: blocks/player/index.js:123
+msgid "— Choose an episode —"
+msgstr "— Choisissez un épisode —"
+
+#: blocks/player/index.js:137
+msgid "Player settings"
+msgstr "Réglages du player"
+
+#: blocks/player/index.js:150
+msgid "What to play"
+msgstr "Que lire ?"
+
+#: blocks/player/index.js:153
+msgid "Latest episode"
+msgstr "Dernier épisode"
+
+#: blocks/player/index.js:154
+msgid "A specific episode"
+msgstr "Un épisode précis"
+
+#: blocks/player/index.js:155
+msgid "Whole show (playlist)"
+msgstr "Toute l’émission (playlist)"
+
+#: blocks/player/index.js:180 blocks/player/index.js:202
+msgid "Currently following the global plugin setting."
+msgstr "Suit actuellement le réglage général de l’extension."
+
+#: blocks/player/index.js:230
+msgid "Choose an episode in the block settings on the right."
+msgstr "Choisissez un épisode dans les réglages du bloc, à droite."
+
+#: blocks/player/index.js:306
+msgid "List settings"
+msgstr "Réglages de la liste"
+
+#: blocks/player/index.js:317
+msgid "Number of episodes"
+msgstr "Nombre d’épisodes"
+
+#: blocks/player/index.js:326
+msgid "Embed a player for each episode"
+msgstr "Intégrer un player pour chaque épisode"
+
+#: blocks/player/block.json
+msgctxt "block title"
+msgid "Ausha Player"
+msgstr "Player Ausha"
+
+#: blocks/player/block.json
+msgctxt "block description"
+msgid ""
+"Embed the Ausha podcast player: latest episode, a specific episode, or the "
+"whole show as a playlist."
+msgstr ""
+"Intégrez le player de podcast Ausha : dernier épisode, épisode précis, ou "
+"toute l’émission en playlist."
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "podcast"
+msgstr "podcast"
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "ausha"
+msgstr "ausha"
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "audio"
+msgstr "audio"
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "player"
+msgstr "lecteur"
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "episode"
+msgstr "épisode"

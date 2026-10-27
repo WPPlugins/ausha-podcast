@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Ausha Podcast
  * Description:       The official Ausha plugin. Embed your podcast player and publish your episodes automatically — always in sync with your show.
- * Version:           1.2.14
+ * Version:           1.2.15
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Ausha
@@ -10,13 +10,14 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       ausha-podcast
+ * Domain Path:       /languages
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AUSHA_PODCAST_VERSION', '1.2.14' );
+define( 'AUSHA_PODCAST_VERSION', '1.2.15' );
 define( 'AUSHA_PODCAST_FILE', __FILE__ );
 define( 'AUSHA_PODCAST_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AUSHA_PODCAST_URL', plugin_dir_url( __FILE__ ) );
@@ -201,6 +202,9 @@ function ausha_podcast_cta_url( $campaign, $base = 'https://www.ausha.co/' ) {
  * Bootstrap.
  */
 function ausha_podcast_init() {
+	// Bundled French translation, used until a translate.wordpress.org language
+	// pack exists (WordPress then prefers the pack in wp-content/languages).
+	load_plugin_textdomain( 'ausha-podcast', false, dirname( plugin_basename( AUSHA_PODCAST_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound
 	Ausha_Cpt::register();
 	Ausha_Player::register();
 	Ausha_Episodes::register();
