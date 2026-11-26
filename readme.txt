@@ -4,7 +4,7 @@ Tags: podcast, player, episodes, rss, audio
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.15
+Stable tag: 1.2.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,10 @@ The plugin settings are removed. Your imported episodes and images remain.
 6. Global settings: import target, publish status, sync frequency, excerpts, player appearance.
 
 == Changelog ==
+
+= 1.2.16 =
+* Fix: two shows with the same title now each get their own archive page (the second one gets a "-2" URL). Existing sites are repaired on update.
+* New "Edit URL" action in the Shows list to change the address of a show page.
 
 = 1.2.15 =
 * French translation bundled with the plugin (admin, front-end and block editor).

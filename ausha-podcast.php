@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Ausha Podcast
  * Description:       The official Ausha plugin. Embed your podcast player and publish your episodes automatically — always in sync with your show.
- * Version:           1.2.15
+ * Version:           1.2.16
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Ausha
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AUSHA_PODCAST_VERSION', '1.2.15' );
+define( 'AUSHA_PODCAST_VERSION', '1.2.16' );
 define( 'AUSHA_PODCAST_FILE', __FILE__ );
 define( 'AUSHA_PODCAST_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AUSHA_PODCAST_URL', plugin_dir_url( __FILE__ ) );

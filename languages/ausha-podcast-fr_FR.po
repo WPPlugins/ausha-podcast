@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ausha Podcast 1.2.14\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ausha-podcast\n"
-"POT-Creation-Date: 2026-10-27T15:39:46+00:00\n"
+"POT-Creation-Date: 2026-11-26T16:15:01+00:00\n"
 "PO-Revision-Date: 2026-09-15 09:30+0000\n"
 "Last-Translator: Ausha <support@ausha.co>\n"
 "Language-Team: Ausha\n"
@@ -36,13 +36,13 @@ msgstr "Ausha"
 msgid "https://www.ausha.co/"
 msgstr "https://www.ausha.co/"
 
-#: ausha-podcast.php:270 includes/class-ausha-cpt.php:30
+#: ausha-podcast.php:274 includes/class-ausha-cpt.php:30
 #: includes/class-ausha-settings.php:58 includes/class-ausha-settings.php:59
 #: includes/class-ausha-settings.php:429
 msgid "Shows"
 msgstr "Émissions"
 
-#: ausha-podcast.php:309 includes/class-ausha-settings.php:700
+#: ausha-podcast.php:313 includes/class-ausha-settings.php:700
 msgid "Every 15 minutes"
 msgstr "Toutes les 15 minutes"
 
@@ -565,20 +565,24 @@ msgstr "Modifier"
 msgid "Sync now"
 msgstr "Synchroniser maintenant"
 
-#: includes/class-ausha-shows-table.php:119
+#: includes/class-ausha-shows-table.php:117
+msgid "Edit URL"
+msgstr "Modifier l’URL"
+
+#: includes/class-ausha-shows-table.php:121
 msgid "Remove this show? Its already-imported episodes will be kept."
 msgstr "Retirer cette émission ? Ses épisodes déjà importés seront conservés."
 
-#: includes/class-ausha-shows-table.php:120
+#: includes/class-ausha-shows-table.php:122
 msgid "Remove"
 msgstr "Retirer"
 
-#: includes/class-ausha-shows-table.php:167
+#: includes/class-ausha-shows-table.php:169
 msgid "Import disabled (player only)"
 msgstr "Import désactivé (player uniquement)"
 
 #. translators: 1: imported episodes, 2: episodes in the feed.
-#: includes/class-ausha-shows-table.php:170
+#: includes/class-ausha-shows-table.php:172
 #, php-format
 msgid "%1$d imported / %2$d in the feed"
 msgstr "%1$d importés / %2$d dans le flux"

@@ -248,10 +248,19 @@ class Ausha_Cpt {
 			update_term_meta( $term->term_id, 'ausha_show_id', $show_id );
 			return (int) $term->term_id;
 		}
+		// Two shows can share a title: a slug already taken gets a "-2" suffix,
+		// otherwise wp_insert_term() refuses the duplicate name (term_exists).
+		$slug    = wp_unique_term_slug(
+			self::pretty_slug( $show_title, $show_id ),
+			(object) array(
+				'taxonomy' => self::TAXONOMY,
+				'parent'   => 0,
+			)
+		);
 		$created = wp_insert_term(
 			$show_title ? $show_title : $show_id,
 			self::TAXONOMY,
-			array( 'slug' => self::pretty_slug( $show_title, $show_id ) )
+			array( 'slug' => $slug )
 		);
 		if ( is_wp_error( $created ) ) {
 			return 0;

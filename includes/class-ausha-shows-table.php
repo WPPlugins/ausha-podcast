@@ -113,6 +113,8 @@ class Ausha_Shows_Table extends WP_List_Table {
 				esc_html__( 'Sync now', 'ausha-podcast' )
 			),
 			'view'   => ( $term && $term->count ) ? sprintf( '<a href="%s">%s</a>', esc_url( self::show_archive_url( $term, $item['language'] ) ), esc_html__( 'View episodes', 'ausha-podcast' ) ) : '',
+			// The native term screen edits the slug used in /show/<slug>/.
+			'slug'   => ( $term && get_edit_term_link( $term, Ausha_Cpt::TAXONOMY, Ausha_Cpt::POST_TYPE ) ) ? sprintf( '<a href="%s">%s</a>', esc_url( get_edit_term_link( $term, Ausha_Cpt::TAXONOMY, Ausha_Cpt::POST_TYPE ) ), esc_html__( 'Edit URL', 'ausha-podcast' ) ) : '',
 			'delete' => sprintf(
 				'<a href="%s" class="submitdelete" onclick="return confirm(\'%s\');">%s</a>',
 				esc_url( $remove_url ),

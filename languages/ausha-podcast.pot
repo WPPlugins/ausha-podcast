@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ausha Podcast 1.2.14\n"
+"Project-Id-Version: Ausha Podcast 1.2.16\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ausha-podcast\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-27T15:39:46+00:00\n"
+"POT-Creation-Date: 2026-11-26T16:15:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ausha-podcast\n"
@@ -36,7 +36,7 @@ msgstr ""
 msgid "https://www.ausha.co/"
 msgstr ""
 
-#: ausha-podcast.php:270
+#: ausha-podcast.php:274
 #: includes/class-ausha-cpt.php:30
 #: includes/class-ausha-settings.php:58
 #: includes/class-ausha-settings.php:59
@@ -44,7 +44,7 @@ msgstr ""
 msgid "Shows"
 msgstr ""
 
-#: ausha-podcast.php:309
+#: ausha-podcast.php:313
 #: includes/class-ausha-settings.php:700
 msgid "Every 15 minutes"
 msgstr ""
@@ -512,20 +512,24 @@ msgstr ""
 msgid "Sync now"
 msgstr ""
 
-#: includes/class-ausha-shows-table.php:119
+#: includes/class-ausha-shows-table.php:117
+msgid "Edit URL"
+msgstr ""
+
+#: includes/class-ausha-shows-table.php:121
 msgid "Remove this show? Its already-imported episodes will be kept."
 msgstr ""
 
-#: includes/class-ausha-shows-table.php:120
+#: includes/class-ausha-shows-table.php:122
 msgid "Remove"
 msgstr ""
 
-#: includes/class-ausha-shows-table.php:167
+#: includes/class-ausha-shows-table.php:169
 msgid "Import disabled (player only)"
 msgstr ""
 
 #. translators: 1: imported episodes, 2: episodes in the feed.
-#: includes/class-ausha-shows-table.php:170
+#: includes/class-ausha-shows-table.php:172
 #, php-format
 msgid "%1$d imported / %2$d in the feed"
 msgstr ""
